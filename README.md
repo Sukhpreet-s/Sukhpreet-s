@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1571524188026-cc1d649962ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU4NzY4ODF8&ixlib=rb-4.1.0&q=80&w=1080" alt="brown barn house">
+  <img width="720" src="https://images.unsplash.com/photo-1523867574998-1a336b6ded04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5NjMzMTR8&ixlib=rb-4.1.0&q=80&w=1080" alt="bird's eye view of field">
   
-  <em>brown barn house</em>
+  <em>bird's eye view of field</em>
   
-  <em>Swedish countryside</em>
+  <em>Cherry- and apple blossom in Franconia Switzerland</em>
   
-  Photo by [Alex Kotomanov](https://www.kotomanov.photo/) on [unsplash.com](https://unsplash.com/)
+  Photo by [Markus Spiske](https://markusspiske.com) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
