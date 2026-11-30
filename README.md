@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1523867574998-1a336b6ded04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5NjMzMTR8&ixlib=rb-4.1.0&q=80&w=1080" alt="bird's eye view of field">
+  <img width="720" src="https://images.unsplash.com/photo-1522125307274-36420256794e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNjA0Mjl8&ixlib=rb-4.1.0&q=80&w=1080" alt="green grass field near mountain">
   
-  <em>bird's eye view of field</em>
+  <em>green grass field near mountain</em>
   
-  <em>Cherry- and apple blossom in Franconia Switzerland</em>
+  <em>Farm to Table</em>
   
-  Photo by [Markus Spiske](https://markusspiske.com) on [unsplash.com](https://unsplash.com/)
+  Photo by [Tim Mossholder](http://timmossholder.com) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
