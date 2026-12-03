@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1543213324-024b81adc95f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNzE4MzV8&ixlib=rb-4.1.0&q=80&w=1080" alt="landscape photography of mountain">
+  <img width="720" src="https://images.unsplash.com/photo-1688261548320-d608f8255e02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNzY5NDV8&ixlib=rb-4.1.0&q=80&w=1080" alt="a large field of green plants with trees in the background">
   
-  <em>landscape photography of mountain</em>
+  <em>a large field of green plants with trees in the background</em>
   
-  <em>This is the breathtaking view at the back of Farm Barn Cafe in Fairlie, Mackenzie.</em>
+  <em>A photo of a vineyard in early summer in Polk County, Oregon, which is part of the Willamette Valley's wine region.</em>
   
-  Photo by [Match Sùmàyà](null) on [unsplash.com](https://unsplash.com/)
+  Photo by [Dan Meyers](null) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
