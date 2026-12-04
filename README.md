@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1688261548320-d608f8255e02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNzY5NDV8&ixlib=rb-4.1.0&q=80&w=1080" alt="a large field of green plants with trees in the background">
+  <img width="720" src="https://images.unsplash.com/photo-1586973831237-7d8dd03a996f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNjU4NDl8&ixlib=rb-4.1.0&q=80&w=1080" alt="woman in blue t-shirt and brown shorts standing on flower field during daytime">
   
-  <em>a large field of green plants with trees in the background</em>
+  <em>woman in blue t-shirt and brown shorts standing on flower field during daytime</em>
   
-  <em>A photo of a vineyard in early summer in Polk County, Oregon, which is part of the Willamette Valley's wine region.</em>
+  <em>Clara Osbourne, owner and farmer of Pasture Song Farm in Chester County, PA, harvests organic ranunculus for spring bouquets</em>
   
-  Photo by [Dan Meyers](null) on [unsplash.com](https://unsplash.com/)
+  Photo by [Zoe Richardson](http://farmsteadphoto.com) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
