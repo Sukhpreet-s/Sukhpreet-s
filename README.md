@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1586973831237-7d8dd03a996f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNjU4NDl8&ixlib=rb-4.1.0&q=80&w=1080" alt="woman in blue t-shirt and brown shorts standing on flower field during daytime">
+  <img width="720" src="https://images.unsplash.com/photo-1470687372616-d48d122e3b06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0ODIyNDN8&ixlib=rb-4.1.0&q=80&w=1080" alt="brown wheat field">
   
-  <em>woman in blue t-shirt and brown shorts standing on flower field during daytime</em>
+  <em>brown wheat field</em>
   
-  <em>Clara Osbourne, owner and farmer of Pasture Song Farm in Chester County, PA, harvests organic ranunculus for spring bouquets</em>
+  <em>null</em>
   
-  Photo by [Zoe Richardson](http://farmsteadphoto.com) on [unsplash.com](https://unsplash.com/)
+  Photo by [Stephen Radford](http://stephenradford.me) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
