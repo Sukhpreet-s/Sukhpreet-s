@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1696441567908-6a04d49e1350?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxOTM5Mjl8&ixlib=rb-4.1.0&q=80&w=1080" alt="a tractor is plowing a field with a trailer">
+  <img width="720" src="https://images.unsplash.com/photo-1609984263066-3535ad427873?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyOTE5Nzh8&ixlib=rb-4.1.0&q=80&w=1080" alt="green grass field near green trees under white sky during daytime">
   
-  <em>a tractor is plowing a field with a trailer</em>
+  <em>green grass field near green trees under white sky during daytime</em>
   
-  <em>null</em>
+  <em>View of a vegetable plantation on the slopes of a mountain with light clouds and light fog</em>
   
-  Photo by [Hannah Shedrow](null) on [unsplash.com](https://unsplash.com/)
+  Photo by [Aldrin Rachman Pradana](http://www.aldrinrachmanpradana.com) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
