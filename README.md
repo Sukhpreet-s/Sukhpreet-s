@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1600917016506-556622b74303?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1OTQyMDN8&ixlib=rb-4.1.0&q=80&w=1080" alt="orange fruit on green grass during daytime">
+  <img width="720" src="https://images.unsplash.com/photo-1470687372616-d48d122e3b06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2Nzg2NjV8&ixlib=rb-4.1.0&q=80&w=1080" alt="brown wheat field">
   
-  <em>orange fruit on green grass during daytime</em>
+  <em>brown wheat field</em>
   
-  <em>Apple orchard trees in late summer, early fall. </em>
+  <em>null</em>
   
-  Photo by [Skylar Zilka](null) on [unsplash.com](https://unsplash.com/)
+  Photo by [Stephen Radford](http://stephenradford.me) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
