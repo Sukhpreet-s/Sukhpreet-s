@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1511735643442-503bb3bd348a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzNzM4MzV8&ixlib=rb-4.1.0&q=80&w=1080" alt="brown grain field">
+  <img width="720" src="https://images.unsplash.com/photo-1761839257475-4ca368dae6c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NzAwMDZ8&ixlib=rb-4.1.0&q=80&w=1080" alt="Elderly couple with harvested garlic bulbs">
   
-  <em>brown grain field</em>
+  <em>Elderly couple with harvested garlic bulbs</em>
   
   <em>null</em>
   
-  Photo by [Ant Rozetsky](https://www.instagram.com/rozetsky/) on [unsplash.com](https://unsplash.com/)
+  Photo by [Land O'Lakes, Inc.](http://www.landolakesinc.com) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
