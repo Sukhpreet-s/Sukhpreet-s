@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1761839257475-4ca368dae6c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NzAwMDZ8&ixlib=rb-4.1.0&q=80&w=1080" alt="Elderly couple with harvested garlic bulbs">
+  <img width="720" src="https://images.unsplash.com/photo-1422651973727-50f085c0b26f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NTMzMTZ8&ixlib=rb-4.1.0&q=80&w=1080" alt="Drone perspective of vineyard rows">
   
-  <em>Elderly couple with harvested garlic bulbs</em>
+  <em>Drone perspective of vineyard rows</em>
   
-  <em>null</em>
+  <em>Taken from a hot air balloon.</em>
   
-  Photo by [Land O'Lakes, Inc.](http://www.landolakesinc.com) on [unsplash.com](https://unsplash.com/)
+  Photo by [Matt Benson](http://mattgyver.com) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
