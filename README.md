@@ -20,13 +20,13 @@
 ----
 
 <div align="center">
-  <img width="720" src="https://images.unsplash.com/photo-1422651973727-50f085c0b26f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NTMzMTZ8&ixlib=rb-4.1.0&q=80&w=1080" alt="Drone perspective of vineyard rows">
+  <img width="720" src="https://images.unsplash.com/photo-1612298389479-585588cab492?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0OTR8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MzY3NDN8&ixlib=rb-4.1.0&q=80&w=1080" alt="brown field under blue sky during daytime">
   
-  <em>Drone perspective of vineyard rows</em>
+  <em>brown field under blue sky during daytime</em>
   
-  <em>Taken from a hot air balloon.</em>
+  <em>Looking over field with bales</em>
   
-  Photo by [Matt Benson](http://mattgyver.com) on [unsplash.com](https://unsplash.com/)
+  Photo by [Léon McGregor](null) on [unsplash.com](https://unsplash.com/)
 </div>
 
 ----
